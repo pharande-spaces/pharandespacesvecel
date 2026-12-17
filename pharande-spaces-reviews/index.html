@@ -42,6 +42,69 @@ content="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/
 
 <link rel="stylesheet" href="../style.css">
 
+<!-- DEMO ONLY: styles for the sample Google reviews section -->
+<style>
+.demo-reviews .demo-banner{
+  max-width:760px;margin:0 auto 28px;padding:10px 16px;
+  background:#fff7e0;border:1px dashed #c9a227;border-radius:8px;
+  color:#6b5200;font-size:14px;text-align:center;
+}
+.demo-reviews .rating-summary{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:28px;max-width:760px;margin:0 auto 40px;padding:28px 32px;
+  background:#fff;border:1px solid #e2e8e4;border-radius:14px;
+  box-shadow:0 6px 24px rgba(16,61,52,.08);
+}
+.demo-reviews .rating-score{text-align:center;min-width:140px}
+.demo-reviews .rating-score strong{
+  display:block;font-size:56px;line-height:1;color:#103d34;font-weight:700;
+}
+.demo-reviews .rating-score .stars{margin:8px 0 4px;font-size:22px}
+.demo-reviews .rating-score small{color:#5b6b64;font-size:14px}
+.demo-reviews .rating-bars{flex:1;min-width:240px}
+.demo-reviews .rating-row{
+  display:flex;align-items:center;gap:10px;font-size:13px;color:#43544c;margin:4px 0;
+}
+.demo-reviews .rating-row .bar{
+  flex:1;height:8px;background:#e8eeea;border-radius:99px;overflow:hidden;
+}
+.demo-reviews .rating-row .bar i{display:block;height:100%;background:#f5b301}
+.demo-reviews .rating-row .count{width:24px;text-align:right}
+.demo-reviews .google-badge{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#43544c;
+  margin-top:10px;
+}
+.demo-reviews .google-badge b{
+  display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;
+  background:#fff;border:1px solid #dadce0;font-family:Arial,sans-serif;
+  font-weight:700;color:#4285f4;font-size:13px;
+}
+.demo-reviews .review-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;
+}
+.demo-reviews .review-card{
+  background:#fff;border:1px solid #e2e8e4;border-radius:14px;padding:22px;
+  box-shadow:0 4px 16px rgba(16,61,52,.06);display:flex;flex-direction:column;gap:12px;
+}
+.demo-reviews .reviewer{display:flex;align-items:center;gap:12px}
+.demo-reviews .reviewer h3{margin:0;font-size:16px;color:#103d34}
+.demo-reviews .reviewer time{font-size:12.5px;color:#6b7a73}
+.demo-reviews .avatar{
+  width:44px;height:44px;border-radius:50%;background:#103d34;color:#fff;
+  display:grid;place-items:center;font-weight:600;font-size:15px;flex:none;
+}
+.demo-reviews .stars{color:#f5b301;letter-spacing:2px;font-size:17px}
+.demo-reviews .review-card p{margin:0;font-size:15px;line-height:1.6;color:#33443c}
+.demo-reviews .review-card .tag{
+  align-self:flex-start;margin-top:auto;font-size:12px;padding:4px 10px;
+  border-radius:99px;background:#e8f1ec;color:#103d34;
+}
+.demo-reviews .view-all{text-align:center;margin-top:32px}
+@media(max-width:560px){
+  .demo-reviews .rating-summary{padding:22px 18px}
+}
+</style>
+
 </head>
 
 <body id="top">
@@ -346,9 +409,9 @@ View Project <span>→</span>
 
 </section>
 
-<!-- CUSTOMER REVIEWS -->
+<!-- CUSTOMER REVIEWS (DEMO LAYOUT) -->
 
-<section class="section cream" id="reviews">
+<section class="section cream demo-reviews" id="reviews">
 
 <div class="container">
 
@@ -369,29 +432,49 @@ services.
 </div>
 
 <!--
-REMOVE THE FOLLOWING EMPTY STATE AFTER ADDING
-YOUR FIRST GENUINE CUSTOMER REVIEW.
+DEMO ONLY: everything in this section is sample content
+to preview the layout of a Google Business Profile (GMB)
+reviews feed. Remove the banner and replace the sample
+cards with live GMB data before any production release.
+Review / AggregateRating schema is intentionally NOT
+included on the sample cards. Add it only for genuine
+reviews (see the template comment further below).
 -->
 
-<div class="review-empty">
+<div class="demo-banner">
+<strong>Demo preview:</strong> sample reviews shown to illustrate
+the layout of a live Google Business Profile feed.
+</div>
 
-<h3>Customer Review Collection</h3>
+<!-- TOTAL RATING SUMMARY -->
 
-<p>
-No independently collected customer reviews have
-been published on this page yet.
-</p>
+<div class="rating-summary" aria-label="Overall rating: 5.0 out of 5 from 10 reviews">
 
-<p>
-The testimonial resources above link directly to
-materials published by the developer.
-</p>
+<div class="rating-score">
 
-<a href="../#projects" class="btn btn-green">
+<strong>5.0</strong>
 
-Explore Pharande Spaces Projects <span>→</span>
+<div class="stars" aria-hidden="true">★★★★★</div>
 
-</a>
+<small>Based on 10 reviews</small>
+
+<div class="google-badge"><b>G</b> Google reviews</div>
+
+</div>
+
+<div class="rating-bars" aria-hidden="true">
+
+<div class="rating-row"><span>5 ★</span><span class="bar"><i style="width:100%"></i></span><span class="count">10</span></div>
+
+<div class="rating-row"><span>4 ★</span><span class="bar"><i style="width:0%"></i></span><span class="count">0</span></div>
+
+<div class="rating-row"><span>3 ★</span><span class="bar"><i style="width:0%"></i></span><span class="count">0</span></div>
+
+<div class="rating-row"><span>2 ★</span><span class="bar"><i style="width:0%"></i></span><span class="count">0</span></div>
+
+<div class="rating-row"><span>1 ★</span><span class="bar"><i style="width:0%"></i></span><span class="count">0</span></div>
+
+</div>
 
 </div>
 
@@ -400,13 +483,11 @@ Explore Pharande Spaces Projects <span>→</span>
 
 REVIEW CARD TEMPLATE WITH HTML MICRODATA
 
-Duplicate this article for each genuine review.
+Use this markup for genuine reviews only.
 Replace every placeholder before publishing.
 
 The review body, author, date and rating must
 match the actual customer submission.
-
-================================================
 
 <article class="review-card"
 itemscope itemtype="https://schema.org/Review">
@@ -475,45 +556,191 @@ ORIGINAL CUSTOMER REVIEW
 
 <div class="review-grid">
 
-<!-- REVIEW 01 -->
+<!-- SAMPLE REVIEW 01 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">RK</div>
+<div>
+<h3>Rohan Kulkarni</h3>
+<time datetime="2026-11-18">18 Nov 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Visited the Vaarivana site with my family and loved the open
+layout. The villa sample house felt spacious and the team
+explained every configuration patiently.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 02 -->
+<!-- SAMPLE REVIEW 02 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">SD</div>
+<div>
+<h3>Sneha Deshmukh</h3>
+<time datetime="2026-11-05">5 Nov 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+The golf-facing villas are beautifully planned. Lots of green
+space and a calm setting away from city noise. Great for a
+weekend-home feel.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 03 -->
+<!-- SAMPLE REVIEW 03 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">AM</div>
+<div>
+<h3>Amit Mehta</h3>
+<time datetime="2026-10-27">27 Oct 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Transparent process from the first site visit to documentation.
+All questions about RERA registration and payment plans were
+answered clearly.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 04 -->
+<!-- SAMPLE REVIEW 04 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">PJ</div>
+<div>
+<h3>Priya Joshi</h3>
+<time datetime="2026-10-14">14 Oct 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Impressed with the quality of finishing in the model villa and
+the thoughtful landscaping around the clubhouse area.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 05 -->
+<!-- SAMPLE REVIEW 05 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">VP</div>
+<div>
+<h3>Vikram Patil</h3>
+<time datetime="2026-09-30">30 Sep 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Good connectivity towards the Mumbai-Pune Expressway and a
+peaceful neighbourhood. The sales team was professional and
+never pushy.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 06 -->
+<!-- SAMPLE REVIEW 06 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">NS</div>
+<div>
+<h3>Neha Sharma</h3>
+<time datetime="2026-09-17">17 Sep 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Loved the villa plots option and the flexibility it offers.
+The site is well maintained and the roads inside the
+township are excellent.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 07 -->
+<!-- SAMPLE REVIEW 07 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">KB</div>
+<div>
+<h3>Karan Bhosale</h3>
+<time datetime="2026-09-02">2 Sep 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+A premium project with a real sense of space. The twin villa
+layouts are smartly designed and ideal for a growing family.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 08 -->
+<!-- SAMPLE REVIEW 08 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">AI</div>
+<div>
+<h3>Anjali Iyer</h3>
+<time datetime="2026-08-21">21 Aug 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Great experience from start to finish. The team arranged a
+smooth site tour and helped us compare villa options easily.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 09 -->
+<!-- SAMPLE REVIEW 09 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">SG</div>
+<div>
+<h3>Sanjay Gokhale</h3>
+<time datetime="2026-08-09">9 Aug 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Pharande Spaces has a strong reputation and Vaarivana lives up
+to it. Excellent planning, greenery and amenities for the
+price point.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 10 -->
+<!-- SAMPLE REVIEW 10 -->
+<article class="review-card">
+<div class="reviewer">
+<div class="avatar">MT</div>
+<div>
+<h3>Meera Thakur</h3>
+<time datetime="2026-07-28">28 Jul 2026</time>
+</div>
+</div>
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<p>
+Wonderful location for anyone wanting a luxury villa lifestyle
+close to nature. Would happily recommend a visit.
+</p>
+<span class="tag">Vaarivana</span>
+</article>
 
-<!-- REVIEW 11 -->
+</div>
 
-<!-- REVIEW 12 -->
+<div class="view-all">
 
-<!-- REVIEW 13 -->
+<a href="../project/vaarivana/" class="btn btn-green">
 
-<!-- REVIEW 14 -->
+Explore Vaarivana <span>→</span>
 
-<!-- REVIEW 15 -->
-
-<!-- REVIEW 16 -->
-
-<!-- REVIEW 17 -->
-
-<!-- REVIEW 18 -->
-
-<!-- REVIEW 19 -->
-
-<!-- REVIEW 20 -->
+</a>
 
 </div>
 
