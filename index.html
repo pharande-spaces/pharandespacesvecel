@@ -1,3242 +1,824 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
+
 <head>
 
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Pharande Spaces | A Known Real Estate Developer In Pune Since 1994</title>
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Discover Pharande Spaces, a Pune-based real estate developer with a legacy dating back to 1994. Explore its approach to quality construction, residential projects, and community-focused development.">
+<title>Pharande Spaces – Real Estate Developer in Pune &amp; PCMC</title>
 
-<meta name="keywords" content="pharande spaces, pharande spaces pune, real estate developer in pune, pune real estate developers, pharande group, pharande real estate, property developers pune, real estate companies in pune">
+<meta name="description"
+content="Discover Pharande Spaces, a Pune real estate developer since 1994. Explore Pharande Spaces projects, Vaarivana villas and residential communities across Pune and PCMC.">
 
-<meta name="robots" content="index, follow">
+<meta name="keywords"
+content="pharande spaces, pharande spaces pune, pharande spaces projects, pharande spaces reviews, real estate developer in pune, pharande group, pharande real estate, property developers pune">
 
-<link rel="canonical" href="https://pharandespaces.vercel.app/" />
+<meta name="robots"
+content="index, follow, max-image-preview:large">
 
-<meta name="google-site-verification" content="_NsW4DteU46ODLAlJTd7tORAoatCzzWRdnPW4kzXMZM" />
+<link rel="canonical"
+href="https://pharandespaces.vercel.app/">
 
-<meta name="theme-color" content="#123b34">
+<meta name="google-site-verification"
+content="_NsW4DteU46ODLAlJTd7tORAoatCzzWRdnPW4kzXMZM">
 
-<!-- GOOGLE FONTS -->
+<meta name="theme-color" content="#103d34">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta property="og:type" content="website">
 
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<meta property="og:title"
+content="Pharande Spaces – Real Estate Developer in Pune">
 
-<style>
+<meta property="og:description"
+content="Explore Pharande Spaces residential projects, luxury villas and integrated townships across Pune and PCMC.">
 
-/* ============================================
-   DESIGN SYSTEM
-============================================ */
+<meta property="og:url"
+content="https://pharandespaces.vercel.app/">
 
-:root{
-    --primary:#123b34;
-    --primary-dark:#092820;
-    --primary-light:#21594b;
-    --gold:#bf985c;
-    --gold-light:#e8cc96;
-    --cream:#f8f6f0;
-    --white:#ffffff;
-    --text:#505c57;
-    --heading:#153a32;
-    --border:#e3e6df;
-    --light-green:#edf3ee;
-    --shadow:0 20px 60px rgba(15,53,43,0.10);
-    --transition:all .4s cubic-bezier(.22,.61,.36,1);
-    --serif:"Playfair Display",Georgia,serif;
-    --sans:"Manrope",Arial,sans-serif;
-}
+<meta property="og:image"
+content="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/kairosa-gallery-01.jpg">
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+<meta name="twitter:card"
+content="summary_large_image">
 
-html{
-    scroll-behavior:smooth;
-    scroll-padding-top:95px;
-}
-
-body{
-    background:var(--white);
-    color:var(--text);
-    font-family:var(--sans);
-    font-size:16px;
-    line-height:1.9;
-    overflow-x:hidden;
-    -webkit-font-smoothing:antialiased;
-}
-
-::selection{
-    background:var(--gold);
-    color:white;
-}
-
-::-webkit-scrollbar{
-    width:8px;
-}
-
-::-webkit-scrollbar-track{
-    background:#f3f3f3;
-}
-
-::-webkit-scrollbar-thumb{
-    background:var(--primary);
-    border-radius:10px;
-}
-
-h1,h2,h3{
-    font-family:var(--serif);
-    color:var(--heading);
-    line-height:1.25;
-    font-weight:500;
-}
-
-p{
-    margin-bottom:20px;
-}
-
-p:last-child{
-    margin-bottom:0;
-}
-
-a{
-    color:inherit;
-    text-decoration:none;
-    transition:var(--transition);
-}
-
-button{
-    font:inherit;
-    cursor:pointer;
-}
-
-img{
-    display:block;
-    width:100%;
-    object-fit:cover;
-}
-
-a:focus-visible,
-button:focus-visible{
-    outline:3px solid var(--gold);
-    outline-offset:5px;
-}
-
-.container{
-    width:min(1200px,90%);
-    margin-inline:auto;
-}
-
-.section-padding{
-    padding:110px 0;
-}
-
-.section-heading{
-    font-size:clamp(34px,4vw,52px);
-    letter-spacing:-1.3px;
-    margin-bottom:25px;
-}
-
-.eyebrow{
-    display:flex;
-    align-items:center;
-    gap:14px;
-    font-size:11px;
-    font-weight:800;
-    letter-spacing:3px;
-    text-transform:uppercase;
-    color:#94713b;
-    margin-bottom:20px;
-}
-
-.eyebrow::before{
-    content:"";
-    width:42px;
-    height:1px;
-    background:var(--gold);
-    flex-shrink:0;
-}
-
-.gold-line{
-    display:block;
-    width:65px;
-    height:2px;
-    background:var(--gold);
-    margin:25px 0 30px;
-    transition:var(--transition);
-}
-
-.section-intro{
-    max-width:850px;
-    margin:0 auto 65px;
-    text-align:center;
-}
-
-.section-intro .eyebrow{
-    justify-content:center;
-}
-
-.section-intro .eyebrow::after{
-    content:"";
-    height:1px;
-    width:42px;
-    background:var(--gold);
-}
-
-.section-intro .gold-line{
-    margin:25px auto;
-}
-
-/* ============================================
-   READING PROGRESS BAR
-============================================ */
-
-.progress-bar{
-    position:fixed;
-    top:0;
-    left:0;
-    height:3px;
-    width:100%;
-    background:linear-gradient(
-        90deg,
-        var(--gold),
-        var(--gold-light)
-    );
-    transform:scaleX(0);
-    transform-origin:left;
-    z-index:2000;
-    pointer-events:none;
-}
-
-/* ============================================
-   NAVIGATION
-============================================ */
-
-.navbar{
-    position:sticky;
-    top:0;
-    z-index:1000;
-    background:rgba(255,255,255,.97);
-    backdrop-filter:blur(18px);
-    border-bottom:1px solid rgba(0,0,0,.05);
-    transition:var(--transition);
-}
-
-.navbar.scrolled{
-    box-shadow:0 8px 35px rgba(0,0,0,.08);
-}
-
-.nav-container{
-    width:min(1320px,92%);
-    margin:auto;
-    min-height:88px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:25px;
-    transition:var(--transition);
-}
-
-.navbar.scrolled .nav-container{
-    min-height:74px;
-}
-
-.logo{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    flex-shrink:0;
-}
-
-.logo-icon{
-    width:46px;
-    height:48px;
-    color:var(--gold);
-    transition:var(--transition);
-}
-
-.logo:hover .logo-icon{
-    transform:translateY(-4px);
-}
-
-.logo-text{
-    display:flex;
-    flex-direction:column;
-    line-height:1;
-}
-
-.logo-name{
-    font-family:var(--serif);
-    font-size:27px;
-    font-weight:600;
-    color:var(--primary);
-    letter-spacing:-.5px;
-}
-
-.logo-sub{
-    font-size:10px;
-    text-transform:uppercase;
-    letter-spacing:6px;
-    font-weight:700;
-    margin-top:7px;
-    color:#94713b;
-}
-
-.nav-links{
-    display:flex;
-    align-items:center;
-    gap:34px;
-    list-style:none;
-}
-
-.nav-links a{
-    position:relative;
-    display:block;
-    font-size:13px;
-    font-weight:700;
-    color:var(--primary);
-    padding:10px 0;
-}
-
-.nav-links a::after{
-    content:"";
-    position:absolute;
-    left:0;
-    bottom:3px;
-    width:0;
-    height:2px;
-    background:var(--gold);
-    transition:var(--transition);
-}
-
-.nav-links a:hover::after,
-.nav-links a.active::after{
-    width:100%;
-}
-
-.nav-links a:hover{
-    color:#94713b;
-}
-
-.nav-cta{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    gap:15px;
-    padding:13px 23px;
-    background:var(--primary);
-    color:white;
-    border:1px solid var(--primary);
-    font-size:12px;
-    font-weight:700;
-    letter-spacing:.4px;
-}
-
-.nav-cta:hover{
-    background:var(--gold);
-    border-color:var(--gold);
-    color:var(--primary-dark);
-    transform:translateY(-3px);
-    box-shadow:0 10px 25px rgba(191,152,92,.25);
-}
-
-.menu-toggle{
-    width:44px;
-    height:44px;
-    display:none;
-    background:none;
-    border:none;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    gap:6px;
-}
-
-.menu-toggle span{
-    width:26px;
-    height:2px;
-    background:var(--primary);
-    transition:var(--transition);
-}
-
-.menu-toggle.open span:first-child{
-    transform:translateY(8px) rotate(45deg);
-}
-
-.menu-toggle.open span:nth-child(2){
-    opacity:0;
-}
-
-.menu-toggle.open span:last-child{
-    transform:translateY(-8px) rotate(-45deg);
-}
-
-/* ============================================
-   HERO SECTION
-============================================ */
-
-.hero{
-    min-height:clamp(650px,88svh,950px);
-    position:relative;
-    display:flex;
-    align-items:center;
-    overflow:hidden;
-    isolation:isolate;
-    background:var(--primary-dark);
-}
-
-.hero-bg{
-    position:absolute;
-    inset:0;
-    z-index:-3;
-    background:
-        url("https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/home-banner-01.jpg")
-        center center / cover no-repeat,
-        url("https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/kairosa-gallery-01.jpg")
-        center center / cover no-repeat;
-    animation:heroZoom 20s ease-in-out infinite alternate;
-}
-
-@keyframes heroZoom{
-    from{
-        transform:scale(1);
-    }
-    to{
-        transform:scale(1.09);
-    }
-}
-
-.hero-overlay{
-    position:absolute;
-    inset:0;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(5,29,24,.92) 0%,
-            rgba(5,29,24,.75) 38%,
-            rgba(5,29,24,.28) 78%,
-            rgba(5,29,24,.18) 100%
-        ),
-        linear-gradient(
-            0deg,
-            rgba(5,29,24,.65),
-            transparent 45%
-        );
-    z-index:-2;
-}
-
-.hero-content{
-    max-width:900px;
-    padding:100px 0 140px;
-}
-
-.hero .eyebrow{
-    color:var(--gold-light);
-    animation:fadeUp .9s ease both;
-}
-
-.hero .eyebrow::before{
-    background:var(--gold-light);
-}
-
-.hero h1{
-    font-size:clamp(43px,5.2vw,77px);
-    font-weight:400;
-    letter-spacing:-1.8px;
-    line-height:1.17;
-    color:white;
-    text-wrap:balance;
-    animation:fadeUp 1s .18s ease both;
-}
-
-.hero h1 em{
-    color:var(--gold-light);
-    font-weight:400;
-}
-
-.hero-actions{
-    display:flex;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:18px;
-    margin-top:42px;
-    animation:fadeUp 1s .36s ease both;
-}
-
-.btn{
-    min-height:56px;
-    padding:16px 30px;
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    gap:20px;
-    font-size:13px;
-    font-weight:700;
-    letter-spacing:.3px;
-    transition:var(--transition);
-}
-
-.btn-primary{
-    background:var(--gold-light);
-    color:var(--primary-dark);
-    border:1px solid var(--gold-light);
-}
-
-.btn-primary:hover{
-    background:white;
-    border-color:white;
-    transform:translateY(-4px);
-    box-shadow:0 15px 30px rgba(0,0,0,.2);
-}
-
-.btn-outline{
-    border:1px solid rgba(255,255,255,.65);
-    color:white;
-    background:rgba(255,255,255,.04);
-    backdrop-filter:blur(5px);
-}
-
-.btn-outline:hover{
-    background:white;
-    color:var(--primary);
-    transform:translateY(-4px);
-}
-
-.arrow{
-    display:inline-block;
-    font-size:20px;
-    transition:transform .35s ease;
-    line-height:1;
-}
-
-.btn:hover .arrow,
-.nav-cta:hover .arrow{
-    transform:translateX(6px);
-}
-
-.hero-bottom{
-    position:absolute;
-    bottom:35px;
-    left:50%;
-    transform:translateX(-50%);
-    width:min(1200px,90%);
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:20px;
-}
-
-.scroll-link{
-    display:flex;
-    align-items:center;
-    gap:13px;
-    color:white;
-    font-size:10px;
-    font-weight:600;
-    letter-spacing:3px;
-    text-transform:uppercase;
-}
-
-.scroll-mouse{
-    width:23px;
-    height:36px;
-    border:1px solid rgba(255,255,255,.7);
-    border-radius:15px;
-    position:relative;
-}
-
-.scroll-mouse::before{
-    content:"";
-    width:3px;
-    height:7px;
-    background:var(--gold-light);
-    position:absolute;
-    left:9px;
-    top:6px;
-    border-radius:5px;
-    animation:scrollDown 1.8s infinite;
-}
-
-@keyframes scrollDown{
-    0%{
-        opacity:0;
-        transform:translateY(0);
-    }
-    45%{
-        opacity:1;
-    }
-    100%{
-        opacity:0;
-        transform:translateY(13px);
-    }
-}
-
-.hero-location{
-    color:rgba(255,255,255,.85);
-    font-size:11px;
-    font-weight:600;
-    letter-spacing:3px;
-    text-transform:uppercase;
-}
-
-@keyframes fadeUp{
-    from{
-        opacity:0;
-        transform:translateY(35px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
-}
-
-/* ============================================
-   LEGACY STRIP
-============================================ */
-
-.legacy-strip{
-    position:relative;
-    background:var(--primary);
-    color:white;
-    overflow:hidden;
-}
-
-.legacy-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    padding:48px 0;
-}
-
-.legacy-item{
-    text-align:center;
-    padding:8px 25px;
-    position:relative;
-    transition:var(--transition);
-}
-
-.legacy-item:not(:last-child){
-    border-right:1px solid rgba(255,255,255,.18);
-}
-
-.legacy-item:hover{
-    transform:translateY(-5px);
-}
-
-.legacy-number{
-    display:block;
-    font-family:var(--serif);
-    font-size:clamp(36px,4vw,56px);
-    color:var(--gold-light);
-    line-height:1.2;
-    margin-bottom:10px;
-}
-
-.legacy-label{
-    display:block;
-    font-size:11px;
-    letter-spacing:2px;
-    text-transform:uppercase;
-    font-weight:600;
-    color:#e3ebe7;
-}
-
-/* ============================================
-   INTRODUCTION
-============================================ */
-
-.intro{
-    background:var(--cream);
-}
-
-.intro-grid{
-    display:grid;
-    grid-template-columns:.9fr 1.1fr;
-    align-items:center;
-    gap:85px;
-}
-
-.intro-visual{
-    position:relative;
-    padding:0 24px 30px 0;
-}
-
-.intro-visual::before{
-    content:"";
-    position:absolute;
-    inset:30px 0 0 30px;
-    border:1px solid var(--gold);
-    pointer-events:none;
-}
-
-.image-frame{
-    position:relative;
-    overflow:hidden;
-    background:linear-gradient(
-        135deg,
-        #31584b,
-        #153a32
-    );
-}
-
-.image-frame img{
-    height:100%;
-    transition:transform 1s cubic-bezier(.22,.61,.36,1);
-}
-
-.image-frame:hover img{
-    transform:scale(1.07);
-}
-
-.intro-image{
-    height:590px;
-}
-
-.intro-image img{
-    object-position:center;
-}
-
-.year-badge{
-    position:absolute;
-    right:-12px;
-    bottom:60px;
-    width:160px;
-    height:160px;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    background:var(--primary);
-    color:white;
-    box-shadow:var(--shadow);
-    border:6px solid var(--cream);
-    transition:var(--transition);
-}
-
-.year-badge:hover{
-    transform:translateY(-8px);
-}
-
-.year-badge small{
-    font-size:11px;
-    font-weight:600;
-    letter-spacing:3px;
-    text-transform:uppercase;
-}
-
-.year-badge strong{
-    font-family:var(--serif);
-    font-size:43px;
-    font-weight:500;
-    color:var(--gold-light);
-    line-height:1.3;
-}
-
-.intro-content{
-    font-size:16px;
-}
-
-.lead-text{
-    font-family:var(--serif);
-    font-size:clamp(23px,2.3vw,31px);
-    line-height:1.55;
-    font-weight:400;
-    color:var(--primary);
-    margin-bottom:25px;
-}
-
-.inline-link{
-    color:var(--primary);
-    font-weight:800;
-    border-bottom:1px solid var(--gold);
-}
-
-.inline-link:hover{
-    color:#94713b;
-    border-color:var(--primary);
-}
-
-.image-caption{
-    position:absolute;
-    bottom:0;
-    right:0;
-    padding:6px 12px;
-    background:rgba(5,29,24,.65);
-    color:white;
-    font-size:10px;
-    letter-spacing:.4px;
-    z-index:2;
-}
-
-/* ============================================
-   COMMUNITY SECTION
-============================================ */
-
-.community{
-    position:relative;
-    background:white;
-}
-
-.community-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    align-items:center;
-    gap:80px;
-}
-
-.community-content{
-    max-width:560px;
-}
-
-.community-visual{
-    position:relative;
-    padding:0 0 45px 40px;
-}
-
-.community-main{
-    height:510px;
-}
-
-.community-small{
-    position:absolute;
-    width:52%;
-    height:215px;
-    bottom:0;
-    left:0;
-    border:8px solid white;
-    box-shadow:var(--shadow);
-}
-
-.community-visual::before{
-    content:"";
-    position:absolute;
-    width:145px;
-    height:145px;
-    top:-25px;
-    right:-20px;
-    background-image:radial-gradient(
-        var(--gold) 1.5px,
-        transparent 1.5px
-    );
-    background-size:12px 12px;
-    opacity:.4;
-}
-
-/* ============================================
-   PROJECT SHOWCASE
-============================================ */
-
-.projects{
-    background:var(--cream);
-    position:relative;
-}
-
-.project-nav{
-    display:flex;
-    flex-wrap:wrap;
-    align-items:center;
-    justify-content:center;
-    gap:12px;
-    margin:-15px 0 60px;
-}
-
-.project-nav a{
-    padding:11px 24px;
-    border:1px solid #d7ddd5;
-    color:var(--primary);
-    font-size:13px;
-    font-weight:700;
-    background:transparent;
-    border-radius:40px;
-}
-
-.project-nav a:hover{
-    background:var(--primary);
-    border-color:var(--primary);
-    color:white;
-    transform:translateY(-3px);
-    box-shadow:0 8px 20px rgba(18,59,52,.16);
-}
-
-.project-list{
-    display:flex;
-    flex-direction:column;
-    gap:45px;
-}
-
-.project-card{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    background:white;
-    position:relative;
-    overflow:hidden;
-    border:1px solid rgba(18,59,52,.07);
-    box-shadow:0 10px 40px rgba(15,53,43,.05);
-    transition:
-        box-shadow .5s ease,
-        border-color .5s ease;
-    scroll-margin-top:105px;
-}
-
-.project-card:hover{
-    box-shadow:0 25px 65px rgba(15,53,43,.15);
-    border-color:rgba(191,152,92,.5);
-}
-
-.project-media{
-    position:relative;
-    overflow:hidden;
-    min-height:455px;
-    background:linear-gradient(
-        135deg,
-        var(--primary-light),
-        var(--primary-dark)
-    );
-}
-
-.project-card:nth-child(even) .project-media{
-    order:2;
-}
-
-.project-media img{
-    position:absolute;
-    inset:0;
-    width:100%;
-    height:100%;
-    transition:transform 1.2s cubic-bezier(.22,.61,.36,1);
-}
-
-.project-card:hover .project-media img{
-    transform:scale(1.08);
-}
-
-.project-media::after{
-    content:"";
-    position:absolute;
-    inset:0;
-    background:linear-gradient(
-        0deg,
-        rgba(8,35,28,.42),
-        transparent 50%
-    );
-    pointer-events:none;
-}
-
-.project-number{
-    position:absolute;
-    top:25px;
-    left:25px;
-    width:62px;
-    height:62px;
-    background:rgba(255,255,255,.94);
-    backdrop-filter:blur(8px);
-    color:var(--primary);
-    display:grid;
-    place-items:center;
-    font-family:var(--serif);
-    font-size:25px;
-    z-index:2;
-    transition:var(--transition);
-}
-
-.project-card:hover .project-number{
-    background:var(--gold-light);
-    transform:translateY(-4px);
-}
-
-.project-location{
-    position:absolute;
-    bottom:25px;
-    left:25px;
-    color:white;
-    display:flex;
-    align-items:center;
-    gap:8px;
-    font-size:12px;
-    font-weight:700;
-    letter-spacing:1.5px;
-    text-transform:uppercase;
-    z-index:2;
-}
-
-.pin{
-    width:17px;
-    height:17px;
-    flex-shrink:0;
-}
-
-.project-info{
-    position:relative;
-    padding:clamp(32px,4vw,60px);
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-}
-
-.project-category{
-    display:inline-flex;
-    align-self:flex-start;
-    padding:6px 13px;
-    background:var(--light-green);
-    color:var(--primary);
-    font-size:10px;
-    letter-spacing:1.6px;
-    font-weight:800;
-    text-transform:uppercase;
-    margin-bottom:20px;
-}
-
-.project-info h3{
-    font-size:clamp(29px,3vw,39px);
-    letter-spacing:-.7px;
-    transition:var(--transition);
-}
-
-.project-card:hover h3{
-    color:#8a6839;
-}
-
-.project-card:hover .gold-line{
-    width:105px;
-}
-
-.project-info .gold-line{
-    margin:20px 0 24px;
-}
-
-.project-info p{
-    font-size:15px;
-    line-height:1.9;
-}
-
-.project-features{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-    padding-top:22px;
-    margin-top:8px;
-    border-top:1px solid var(--border);
-}
-
-.project-features span{
-    font-size:11px;
-    font-weight:700;
-    color:var(--primary);
-    padding:7px 12px;
-    border:1px solid var(--border);
-    background:#fcfcfa;
-    transition:var(--transition);
-}
-
-.project-features span:hover{
-    background:var(--primary);
-    color:white;
-    border-color:var(--primary);
-}
-
-/* ============================================
-   LIFESTYLE SECTION
-============================================ */
-
-.lifestyle{
-    position:relative;
-    min-height:650px;
-    display:flex;
-    align-items:center;
-    isolation:isolate;
-    overflow:hidden;
-    background:var(--primary-dark);
-}
-
-.lifestyle-bg{
-    position:absolute;
-    inset:0;
-    z-index:-3;
-    background:
-        url("https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/puneville-gallery-03.jpg")
-        center center / cover no-repeat;
-    transition:transform 2s ease;
-}
-
-.lifestyle:hover .lifestyle-bg{
-    transform:scale(1.04);
-}
-
-.lifestyle::before{
-    content:"";
-    position:absolute;
-    inset:0;
-    background:linear-gradient(
-        90deg,
-        rgba(4,32,25,.96) 0%,
-        rgba(4,32,25,.90) 40%,
-        rgba(4,32,25,.42) 75%,
-        rgba(4,32,25,.22) 100%
-    );
-    z-index:-2;
-}
-
-.lifestyle-content{
-    max-width:650px;
-    padding:100px 0;
-}
-
-.lifestyle-content h2{
-    color:white;
-}
-
-.lifestyle-content p{
-    color:#e2ebe5;
-    font-size:16px;
-}
-
-.lifestyle-content .eyebrow{
-    color:var(--gold-light);
-}
-
-/* ============================================
-   SUSTAINABILITY
-============================================ */
-
-.sustainability{
-    position:relative;
-    overflow:hidden;
-    background:var(--light-green);
-}
-
-.sustainability-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    align-items:center;
-    gap:80px;
-}
-
-.sustainability-image{
-    height:540px;
-    border-radius:250px 250px 0 0;
-    position:relative;
-    box-shadow:var(--shadow);
-}
-
-.sustainability-visual{
-    position:relative;
-}
-
-.sustainability-visual::before{
-    content:"";
-    position:absolute;
-    inset:-16px 16px 16px -16px;
-    border:1px solid var(--gold);
-    border-radius:260px 260px 0 0;
-    pointer-events:none;
-}
-
-.leaf-icon{
-    display:grid;
-    place-items:center;
-    width:65px;
-    height:65px;
-    background:var(--primary);
-    color:var(--gold-light);
-    border-radius:50%;
-    margin-bottom:25px;
-    transition:var(--transition);
-}
-
-.leaf-icon:hover{
-    transform:rotate(-12deg) scale(1.08);
-}
-
-.leaf-icon svg{
-    width:32px;
-    height:32px;
-}
-
-/* ============================================
-   LOOKING AHEAD
-============================================ */
-
-.future{
-    background:white;
-    position:relative;
-}
-
-.future-grid{
-    display:grid;
-    grid-template-columns:.8fr 1.2fr;
-    gap:90px;
-    align-items:start;
-}
-
-.future-heading{
-    position:sticky;
-    top:130px;
-}
-
-.future-heading .section-heading{
-    font-size:clamp(44px,5vw,68px);
-}
-
-.future-decoration{
-    width:120px;
-    height:120px;
-    margin-top:35px;
-    border:1px solid var(--gold);
-    border-radius:50%;
-    display:grid;
-    place-items:center;
-    color:var(--gold);
-    font-size:43px;
-    transition:var(--transition);
-}
-
-.future-decoration:hover{
-    color:white;
-    background:var(--primary);
-    border-color:var(--primary);
-    transform:rotate(-15deg);
-}
-
-.future-text{
-    font-size:16px;
-}
-
-.future-quote{
-    margin-top:35px;
-    padding:28px 30px;
-    border-left:3px solid var(--gold);
-    background:var(--cream);
-    color:var(--primary);
-    font-family:var(--serif);
-    font-size:23px;
-    line-height:1.6;
-    font-style:italic;
-}
-
-.future-quote p{
-    margin:0;
-}
-
-/* ============================================
-   FAQ AND LIST STYLES RETAINED
-============================================ */
-
-ul.points{
-    padding-left:20px;
-    margin-top:10px;
-    margin-bottom:20px;
-}
-
-ul.points li{
-    margin-bottom:10px;
-}
-
-ul.points li::marker{
-    color:var(--gold);
-}
-
-.faq{
-    margin-top:40px;
-}
-
-.faq-item{
-    background:white;
-    padding:25px;
-    margin-bottom:20px;
-    border-radius:10px;
-    box-shadow:0 4px 14px rgba(0,0,0,.08);
-    transition:var(--transition);
-}
-
-.faq-item:hover{
-    transform:translateY(-5px);
-    box-shadow:var(--shadow);
-}
-
-.faq-item h3{
-    font-size:20px;
-    color:var(--primary);
-    margin-bottom:10px;
-}
-
-/* ============================================
-   FOOTER
-============================================ */
-
-footer{
-    position:relative;
-    overflow:hidden;
-    background:var(--primary-dark);
-    color:white;
-    padding:70px 0 30px;
-}
-
-footer::before{
-    content:"";
-    position:absolute;
-    width:420px;
-    height:420px;
-    border:1px solid rgba(232,204,150,.12);
-    border-radius:50%;
-    top:-250px;
-    right:-70px;
-    pointer-events:none;
-}
-
-.footer-main{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:40px;
-    padding-bottom:45px;
-    border-bottom:1px solid rgba(255,255,255,.15);
-}
-
-.footer-logo .logo-name{
-    color:white;
-}
-
-.footer-logo .logo-sub{
-    color:var(--gold-light);
-}
-
-.footer-links{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:28px;
-    flex-wrap:wrap;
-}
-
-.footer-links a{
-    font-size:13px;
-    font-weight:600;
-    color:#d7e1dd;
-}
-
-.footer-links a:hover{
-    color:var(--gold-light);
-    transform:translateY(-3px);
-}
-
-.footer-bottom{
-    padding-top:25px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:20px;
-}
-
-.footer-bottom p{
-    margin:0;
-    font-size:13px;
-    color:#c3d2cb;
-}
-
-.footer-bottom a{
-    font-size:12px;
-    color:var(--gold-light);
-    font-weight:600;
-}
-
-.footer-bottom a:hover{
-    color:white;
-}
-
-/* ============================================
-   BACK TO TOP
-============================================ */
-
-.back-top{
-    position:fixed;
-    right:25px;
-    bottom:25px;
-    width:50px;
-    height:50px;
-    border:none;
-    background:var(--primary);
-    color:white;
-    border-radius:50%;
-    display:grid;
-    place-items:center;
-    box-shadow:0 8px 28px rgba(0,0,0,.2);
-    z-index:900;
-    opacity:0;
-    visibility:hidden;
-    transform:translateY(20px);
-    transition:var(--transition);
-    font-size:23px;
-}
-
-.back-top.show{
-    opacity:1;
-    visibility:visible;
-    transform:translateY(0);
-}
-
-.back-top:hover{
-    background:var(--gold-light);
-    color:var(--primary);
-    transform:translateY(-5px);
-}
-
-/* ============================================
-   IMAGE FALLBACK
-============================================ */
-
-.image-unavailable{
-    background:
-        repeating-linear-gradient(
-            135deg,
-            transparent 0px,
-            transparent 35px,
-            rgba(255,255,255,.045) 36px,
-            transparent 37px
-        ),
-        linear-gradient(
-            135deg,
-            var(--primary-light),
-            var(--primary-dark)
-        );
-}
-
-.image-unavailable::before{
-    content:attr(data-label);
-    position:absolute;
-    inset:0;
-    display:grid;
-    place-items:center;
-    text-align:center;
-    font-family:var(--serif);
-    color:var(--gold-light);
-    font-size:30px;
-    padding:25px;
-}
-
-.image-unavailable .image-caption{
-    display:none;
-}
-
-/* ============================================
-   SCROLL ANIMATIONS
-============================================ */
-
-.motion-ready .reveal{
-    opacity:0;
-    transform:translateY(42px);
-    transition:
-        opacity .85s ease,
-        transform .85s cubic-bezier(.22,.61,.36,1);
-}
-
-.motion-ready .reveal-left{
-    opacity:0;
-    transform:translateX(-45px);
-    transition:
-        opacity .9s ease,
-        transform .9s cubic-bezier(.22,.61,.36,1);
-}
-
-.motion-ready .reveal-right{
-    opacity:0;
-    transform:translateX(45px);
-    transition:
-        opacity .9s ease,
-        transform .9s cubic-bezier(.22,.61,.36,1);
-}
-
-.motion-ready .reveal.visible,
-.motion-ready .reveal-left.visible,
-.motion-ready .reveal-right.visible{
-    opacity:1;
-    transform:translate(0,0);
-}
-
-.motion-ready .project-card.visible{
-    transition:
-        opacity .85s ease,
-        transform .85s ease,
-        box-shadow .5s ease,
-        border-color .5s ease;
-}
-
-/* ============================================
-   TABLET RESPONSIVE
-============================================ */
-
-@media(max-width:1100px){
-
-    .nav-links{
-        gap:20px;
-    }
-
-    .nav-links a{
-        font-size:12px;
-    }
-
-    .nav-cta{
-        padding:12px 16px;
-    }
-
-    .intro-grid,
-    .community-grid,
-    .sustainability-grid{
-        gap:50px;
-    }
-
-    .project-info{
-        padding:35px;
-    }
-
-    .future-grid{
-        gap:50px;
-    }
-
-}
-
-@media(max-width:950px){
-
-    .section-padding{
-        padding:85px 0;
-    }
-
-    .nav-container{
-        min-height:76px;
-    }
-
-    .menu-toggle{
-        display:flex;
-    }
-
-    .nav-cta{
-        display:none;
-    }
-
-    .nav-links{
-        display:flex;
-        flex-direction:column;
-        align-items:stretch;
-        position:absolute;
-        top:100%;
-        left:0;
-        width:100%;
-        background:white;
-        padding:0 5%;
-        gap:0;
-        visibility:hidden;
-        opacity:0;
-        max-height:0;
-        overflow:hidden;
-        box-shadow:0 20px 30px rgba(0,0,0,.1);
-        transition:var(--transition);
-    }
-
-    .nav-links.open{
-        visibility:visible;
-        opacity:1;
-        max-height:80vh;
-        overflow-y:auto;
-        padding:15px 5% 25px;
-    }
-
-    .nav-links a{
-        font-size:15px;
-        padding:16px 0;
-        border-bottom:1px solid var(--border);
-    }
-
-    .nav-links a::after{
-        display:none;
-    }
-
-    .nav-links a.active{
-        color:#94713b;
-    }
-
-    .intro-grid,
-    .community-grid,
-    .sustainability-grid,
-    .future-grid{
-        grid-template-columns:1fr;
-        gap:50px;
-    }
-
-    .intro-visual{
-        max-width:650px;
-        width:100%;
-        margin:auto;
-    }
-
-    .intro-image{
-        height:500px;
-    }
-
-    .community-content{
-        max-width:none;
-    }
-
-    .community-main{
-        height:450px;
-    }
-
-    .community-small{
-        height:200px;
-    }
-
-    .project-card{
-        grid-template-columns:1fr;
-    }
-
-    .project-card:nth-child(even) .project-media{
-        order:0;
-    }
-
-    .project-media{
-        min-height:400px;
-    }
-
-    .project-info{
-        padding:40px;
-    }
-
-    .sustainability-visual{
-        max-width:600px;
-        width:95%;
-        margin:auto;
-    }
-
-    .sustainability-image{
-        height:500px;
-    }
-
-    .future-heading{
-        position:static;
-    }
-
-    .future-decoration{
-        display:none;
-    }
-
-    .future-grid{
-        gap:10px;
-    }
-
-    .footer-main{
-        flex-direction:column;
-    }
-
-}
-
-/* ============================================
-   MOBILE RESPONSIVE
-============================================ */
-
-@media(max-width:600px){
-
-    html{
-        scroll-padding-top:80px;
-    }
-
-    body{
-        font-size:15px;
-        line-height:1.85;
-    }
-
-    .container{
-        width:89%;
-    }
-
-    .section-padding{
-        padding:65px 0;
-    }
-
-    .section-heading{
-        font-size:33px;
-        letter-spacing:-.7px;
-    }
-
-    .section-intro{
-        margin-bottom:42px;
-    }
-
-    .eyebrow{
-        font-size:10px;
-        letter-spacing:2px;
-        gap:10px;
-    }
-
-    .eyebrow::before,
-    .section-intro .eyebrow::after{
-        width:28px;
-    }
-
-    .nav-container{
-        min-height:70px;
-    }
-
-    .navbar.scrolled .nav-container{
-        min-height:65px;
-    }
-
-    .logo-icon{
-        width:37px;
-        height:40px;
-    }
-
-    .logo-name{
-        font-size:23px;
-    }
-
-    .logo-sub{
-        font-size:9px;
-        letter-spacing:5px;
-    }
-
-    .hero{
-        min-height:650px;
-    }
-
-    .hero-overlay{
-        background:linear-gradient(
-            90deg,
-            rgba(5,29,24,.89),
-            rgba(5,29,24,.60)
-        );
-    }
-
-    .hero-content{
-        padding:85px 0 115px;
-    }
-
-    .hero h1{
-        font-size:clamp(37px,9.3vw,48px);
-        letter-spacing:-.8px;
-        line-height:1.2;
-    }
-
-    .hero-actions{
-        margin-top:32px;
-        gap:12px;
-    }
-
-    .btn{
-        font-size:12px;
-        min-height:50px;
-        padding:13px 20px;
-        gap:12px;
-    }
-
-    .hero-location{
-        display:none;
-    }
-
-    .hero-bottom{
-        bottom:27px;
-    }
-
-    .legacy-grid{
-        padding:32px 0;
-    }
-
-    .legacy-item{
-        padding:5px 7px;
-    }
-
-    .legacy-number{
-        font-size:32px;
-    }
-
-    .legacy-label{
-        font-size:9px;
-        letter-spacing:.8px;
-        line-height:1.5;
-    }
-
-    .intro-visual{
-        padding:0 15px 20px 0;
-    }
-
-    .intro-image{
-        height:385px;
-    }
-
-    .year-badge{
-        width:120px;
-        height:120px;
-        bottom:35px;
-        right:-4px;
-    }
-
-    .year-badge strong{
-        font-size:34px;
-    }
-
-    .year-badge small{
-        font-size:10px;
-    }
-
-    .intro-content,
-    .future-text{
-        font-size:15px;
-    }
-
-    .lead-text{
-        font-size:23px;
-    }
-
-    .community-visual{
-        padding:0 0 30px 20px;
-    }
-
-    .community-main{
-        height:350px;
-    }
-
-    .community-small{
-        width:57%;
-        height:150px;
-        border-width:5px;
-    }
-
-    .community-visual::before{
-        right:-10px;
-    }
-
-    .project-nav{
-        gap:8px;
-        margin:0 0 35px;
-    }
-
-    .project-nav a{
-        padding:8px 15px;
-        font-size:11px;
-    }
-
-    .project-list{
-        gap:28px;
-    }
-
-    .project-media{
-        min-height:270px;
-    }
-
-    .project-info{
-        padding:27px 23px 30px;
-    }
-
-    .project-info h3{
-        font-size:29px;
-    }
-
-    .project-info p{
-        font-size:14px;
-    }
-
-    .project-number{
-        width:48px;
-        height:48px;
-        font-size:21px;
-        top:15px;
-        left:15px;
-    }
-
-    .project-location{
-        left:15px;
-        bottom:24px;
-        font-size:10px;
-    }
-
-    .project-features{
-        gap:7px;
-    }
-
-    .project-features span{
-        font-size:10px;
-        padding:6px 10px;
-    }
-
-    .image-caption{
-        font-size:9px;
-        padding:4px 8px;
-    }
-
-    .lifestyle{
-        min-height:auto;
-    }
-
-    .lifestyle::before{
-        background:rgba(4,32,25,.85);
-    }
-
-    .lifestyle-content{
-        padding:75px 0;
-    }
-
-    .lifestyle-content p{
-        font-size:15px;
-    }
-
-    .sustainability-image{
-        height:390px;
-    }
-
-    .sustainability-visual::before{
-        inset:-10px 10px 10px -10px;
-    }
-
-    .future-heading .section-heading{
-        font-size:42px;
-    }
-
-    .future-quote{
-        padding:22px;
-        font-size:20px;
-    }
-
-    footer{
-        padding:50px 0 25px;
-    }
-
-    .footer-links{
-        gap:15px 22px;
-    }
-
-    .footer-links a{
-        font-size:12px;
-    }
-
-    .footer-bottom{
-        flex-direction:column;
-        text-align:center;
-        gap:10px;
-    }
-
-    .back-top{
-        right:15px;
-        bottom:15px;
-        width:44px;
-        height:44px;
-    }
-
-    .motion-ready .reveal-left,
-    .motion-ready .reveal-right{
-        transform:translateY(35px);
-    }
-
-}
-
-/* ACCESSIBILITY */
-
-@media(prefers-reduced-motion:reduce){
-
-    *,
-    *::before,
-    *::after{
-        animation:none !important;
-        transition:none !important;
-        scroll-behavior:auto !important;
-    }
-
-    .motion-ready .reveal,
-    .motion-ready .reveal-left,
-    .motion-ready .reveal-right{
-        opacity:1;
-        transform:none;
-    }
-
-}
-
-</style>
+<link rel="stylesheet" href="style.css">
 
 </head>
 
 <body id="top">
 
-<!-- READING PROGRESS -->
+<!-- NAVIGATION -->
 
-<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+<header>
 
-<!-- REUSABLE SVG ICONS -->
+<nav class="navbar" aria-label="Main navigation">
 
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="0"
-     height="0"
-     style="position:absolute"
-     aria-hidden="true">
+<a class="logo" href="./">
 
-    <symbol id="brand-icon" viewBox="0 0 50 54">
-        <g fill="none"
-           stroke="currentColor"
-           stroke-width="1.8"
-           stroke-linejoin="round">
-            <path d="M3 49V21L16 13V49"/>
-            <path d="M16 49V10L29 3V49"/>
-            <path d="M29 49V16L43 24V49"/>
-            <path d="M1 49H48"/>
-            <path d="M9 25V44M22 15V44M36 27V44"/>
-        </g>
-    </symbol>
+<span class="logo-icon" aria-hidden="true">
+<i></i><i></i><i></i>
+</span>
 
-    <symbol id="location-icon" viewBox="0 0 24 24">
-        <g fill="none"
-           stroke="currentColor"
-           stroke-width="1.8"
-           stroke-linecap="round"
-           stroke-linejoin="round">
-            <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
-            <circle cx="12" cy="10" r="3"/>
-        </g>
-    </symbol>
+<span class="logo-name">
+Pharande
+<small>Spaces</small>
+</span>
 
-</svg>
+</a>
 
-<!-- ============================================
-     NAVIGATION
-============================================= -->
+<ul class="nav-links">
 
-<nav class="navbar" id="navbar" aria-label="Main navigation">
+<li><a href="./" class="active">Home</a></li>
 
-    <div class="nav-container">
+<li><a href="#about">Our Legacy</a></li>
 
-        <a href="#top" class="logo" aria-label="Pharande Spaces home">
+<li><a href="#projects">Projects</a></li>
 
-            <svg class="logo-icon" aria-hidden="true">
-                <use href="#brand-icon"></use>
-            </svg>
+<li><a href="project/vaarivana/">Vaarivana</a></li>
 
-            <span class="logo-text">
-                <span class="logo-name">Pharande</span>
-                <span class="logo-sub">Spaces</span>
-            </span>
+<li><a href="pharande-spaces-reviews/">Reviews</a></li>
 
-        </a>
+<li><a href="#sustainability">Sustainability</a></li>
 
-        <ul class="nav-links" id="navLinks">
+</ul>
 
-            <li><a href="#about">Our Legacy</a></li>
+<a href="#projects" class="nav-button">
+Explore Projects ↗
+</a>
 
-            <li><a href="#community">Communities</a></li>
+<details class="mobile-nav">
 
-            <li><a href="#projects">Projects</a></li>
+<summary aria-label="Navigation menu">☰</summary>
 
-            <li><a href="#lifestyle">Lifestyle</a></li>
+<div class="mobile-links">
 
-            <li><a href="#sustainability">Sustainability</a></li>
+<a href="./">Home</a>
 
-        </ul>
+<a href="#about">Our Legacy</a>
 
-        <a class="nav-cta" href="#projects">
-            Explore Projects
-            <span class="arrow" aria-hidden="true">↗</span>
-        </a>
+<a href="#projects">Projects</a>
 
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open navigation"
-                aria-expanded="false"
-                aria-controls="navLinks">
+<a href="project/vaarivana/">Vaarivana</a>
 
-            <span></span>
-            <span></span>
-            <span></span>
+<a href="pharande-spaces-reviews/">Reviews</a>
 
-        </button>
-
-    </div>
-
-</nav>
-
-<main>
-
-<!-- ============================================
-     HERO SECTION
-============================================= -->
-
-<section class="hero">
-
-    <div class="hero-bg" aria-hidden="true"></div>
-
-    <div class="hero-overlay" aria-hidden="true"></div>
-
-    <div class="container">
-
-        <div class="hero-content">
-
-            <div class="eyebrow">
-                Pharande Spaces · Since 1994
-            </div>
-
-            <h1>
-                How Pharande Spaces Has Contributed to the
-                <em>Growth of PCMC</em>
-                Since 1994
-            </h1>
-
-            <div class="hero-actions">
-
-                <a href="#projects" class="btn btn-primary">
-                    Explore Projects
-                    <span class="arrow" aria-hidden="true">→</span>
-                </a>
-
-                <a href="#about" class="btn btn-outline">
-                    Our Legacy
-                    <span class="arrow" aria-hidden="true">↓</span>
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <div class="hero-bottom">
-
-        <a href="#about" class="scroll-link">
-            <span class="scroll-mouse" aria-hidden="true"></span>
-            Scroll to Discover
-        </a>
-
-        <span class="hero-location">
-            Pune &amp; PCMC
-        </span>
-
-    </div>
-
-</section>
-
-<!-- ============================================
-     LEGACY HIGHLIGHTS
-============================================= -->
-
-<div class="legacy-strip">
-
-    <div class="container">
-
-        <div class="legacy-grid">
-
-            <div class="legacy-item reveal">
-
-                <span class="legacy-number">1994</span>
-
-                <span class="legacy-label">
-                    Our Legacy Begins
-                </span>
-
-            </div>
-
-            <div class="legacy-item reveal">
-
-                <span class="legacy-number">30+</span>
-
-                <span class="legacy-label">
-                    Years of Experience
-                </span>
-
-            </div>
-
-            <div class="legacy-item reveal">
-
-                <span class="legacy-number">05</span>
-
-                <span class="legacy-label">
-                    Featured Projects
-                </span>
-
-            </div>
-
-        </div>
-
-    </div>
+<a href="#sustainability">Sustainability</a>
 
 </div>
 
-<!-- ============================================
-     ORIGINAL INTRODUCTION
-============================================= -->
+</details>
 
-<section class="intro section-padding" id="about">
+</nav>
 
-    <div class="container">
+</header>
 
-        <div class="intro-grid">
+<main itemscope itemtype="https://schema.org/AboutPage">
 
-            <div class="intro-visual reveal-left">
+<meta itemprop="url"
+content="https://pharandespaces.vercel.app/">
 
-                <div class="image-frame intro-image"
-                     data-label="Pharande Spaces">
+<!-- HERO -->
 
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/l-axis-gallery-01.jpg"
-                        alt="Architectural impression of L-Axis residences by Pharande Spaces"
-                        loading="lazy"
-                        decoding="async">
+<section class="hero home-hero">
 
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
+<div class="container">
 
-                </div>
+<div class="hero-content">
 
-                <div class="year-badge">
+<div class="eyebrow">
+Pune &amp; PCMC · Since 1994
+</div>
 
-                    <small>Since</small>
-                    <strong>1994</strong>
+<h1 itemprop="name">
 
-                </div>
+Pharande Spaces
 
-            </div>
+<em>Real Estate Developer in Pune &amp; PCMC</em>
 
-            <div class="intro-content reveal-right">
+</h1>
 
-                <div class="eyebrow">
-                    Our Legacy
-                </div>
+<p itemprop="description">
 
-                <p class="lead-text">
-                    Over the past three decades, Pimpri-Chinchwad has undergone a remarkable transformation. What was once primarily known for its industrial activity has developed into a major residential and employment destination within the Pune metropolitan region.
-                </p>
+Discover residential apartments, premium golf villas,
+integrated townships and thoughtfully planned
+communities across Pune and Pimpri-Chinchwad.
 
-                <span class="gold-line"></span>
+</p>
 
-                <p>
-                    Having been part of this journey since 1994
-                    <a class="inline-link" href="https://pharandespaces.com/">Pharande Spaces</a>
-                    has witnessed this transformation closely. The company's approach has focused on identifying emerging locations and creating thoughtfully planned communities that can grow alongside the city.
-                </p>
+<div class="hero-actions">
 
-                <p>
-                    In the early 1990s, areas such as Pradhikaran, Moshi, Ravet, Punawale and Spine Road were still developing. Residential choices were comparatively limited, while many homebuyers preferred established areas of Pune. Over time, however, improved infrastructure, employment opportunities and better connectivity changed the residential landscape.
-                </p>
+<a href="#projects" class="btn btn-primary">
+Explore Projects <span>→</span>
+</a>
 
-                <p>
-                    Today, the demand for well-planned homes across Pune and PCMC continues to grow. This evolution has also shaped the diverse portfolio of Pharande Spaces projects.
-                </p>
+<a href="pharande-spaces-reviews/"
+class="btn btn-outline">
+Pharande Spaces Reviews <span>↗</span>
+</a>
 
-            </div>
+</div>
 
-        </div>
+</div>
 
-    </div>
+</div>
+
+<div class="hero-caption">
+Kairosa · Artistic Impression
+</div>
 
 </section>
 
-<!-- ============================================
-     COMMUNITY SECTION
-============================================= -->
+<!-- BRAND HIGHLIGHTS -->
 
-<section class="community section-padding" id="community">
+<section class="stats">
 
-    <div class="container">
+<div class="container stats-grid">
 
-        <div class="community-grid">
+<div class="stat">
+<strong>1994</strong>
+<small>Our Legacy Begins</small>
+</div>
 
-            <div class="community-content reveal-left">
+<div class="stat">
+<strong>30+</strong>
+<small>Years of Experience</small>
+</div>
 
-                <div class="eyebrow">
-                    Community Living
-                </div>
+<div class="stat">
+<strong>05</strong>
+<small>Featured Projects</small>
+</div>
 
-                <h2 class="section-heading">
-                    Building Communities Alongside a Growing PCMC
-                </h2>
-
-                <span class="gold-line"></span>
-
-                <p>
-                    Urban development is not simply about constructing buildings. It involves understanding how people want to live and how neighbourhoods evolve over time.
-                </p>
-
-                <p>
-                    Pharande Spaces has followed a community-focused approach across its developments. The emphasis has been on combining homes with amenities, open spaces, recreation, connectivity and everyday conveniences.
-                </p>
-
-                <p>
-                    This philosophy can be seen across the company's residential portfolio, with each project designed around the characteristics and requirements of its location.
-                </p>
-
-            </div>
-
-            <div class="community-visual reveal-right">
-
-                <div class="image-frame community-main"
-                     data-label="Community Living">
-
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/puneville-gallery-02.jpg"
-                        alt="Puneville landscaped residential amenities and swimming pool"
-                        loading="lazy"
-                        decoding="async">
-
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
-
-                </div>
-
-                <div class="image-frame community-small"
-                     data-label="Lifestyle">
-
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/kairosa-gallery-01.jpg"
-                        alt="Kairosa swimming pool and clubhouse"
-                        loading="lazy"
-                        decoding="async">
-
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
-<!-- ============================================
-     PROJECTS SECTION
-============================================= -->
+<!-- INTRODUCTION -->
 
-<section class="projects section-padding" id="projects">
+<section class="section cream" id="about">
 
-    <div class="container">
+<div class="container split">
 
-        <div class="section-intro reveal">
+<div class="image-decoration">
 
-            <div class="eyebrow">
-                Residential Portfolio
-            </div>
+<figure class="photo">
 
-            <h2 class="section-heading">
-                Exploring Pharande Spaces Projects Across Pune and PCMC
-            </h2>
+<img
+src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/l-axis-gallery-01.jpg"
+alt="Pharande Spaces L-Axis residential towers in Pune"
+loading="lazy">
 
-            <span class="gold-line"></span>
+<figcaption>Artistic Impression</figcaption>
 
-        </div>
+</figure>
 
-        <div class="project-nav reveal" aria-label="Featured projects">
+<div class="year">
 
-            <a href="#vaarivana">Vaarivana</a>
+<small>Since</small>
 
-            <a href="#puneville">Puneville</a>
+<strong>1994</strong>
 
-            <a href="#l-axis">L-Axis</a>
+</div>
 
-            <a href="#kairosa">Kairosa</a>
+</div>
 
-            <a href="#vaanya">Vaanya</a>
+<div>
 
-        </div>
+<div class="eyebrow">Our Legacy</div>
 
-        <div class="project-list">
+<h2>
+How Pharande Spaces Has Contributed to the Growth of PCMC Since 1994
+</h2>
 
-            <!-- PROJECT 01 : VAARIVANA -->
+<div class="line"></div>
 
-            <article class="project-card reveal" id="vaarivana">
+<p>
+Over the past three decades, Pimpri-Chinchwad has undergone a remarkable transformation. What was once primarily known for its industrial activity has developed into a major residential and employment destination within the Pune metropolitan region.
+</p>
 
-                <div class="project-media" data-label="Vaarivana">
+<p>
+Having been part of this journey since 1994
 
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/vaarivana-gallery-01.jpg"
-                        alt="Vaarivana golf course and premium villa community at Urse"
-                        loading="lazy"
-                        decoding="async">
+<span itemprop="about"
+itemscope itemtype="https://schema.org/Organization">
 
-                    <span class="project-number">01</span>
+<a class="text-link"
+itemprop="url"
+href="https://pharandespaces.com/">
 
-                    <div class="project-location">
+<span itemprop="name">Pharande Spaces</span>
 
-                        <svg class="pin" aria-hidden="true">
-                            <use href="#location-icon"></use>
-                        </svg>
+</a>
 
-                        Urse
+</span>
 
-                    </div>
+has witnessed this transformation closely. The company's approach has focused on identifying emerging locations and creating thoughtfully planned communities that can grow alongside the city.
+</p>
 
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
+<p>
+In the early 1990s, areas such as Pradhikaran, Moshi, Ravet, Punawale and Spine Road were still developing. Residential choices were comparatively limited, while many homebuyers preferred established areas of Pune. Over time, however, improved infrastructure, employment opportunities and better connectivity changed the residential landscape.
+</p>
 
-                </div>
+<p>
+Today, the demand for well-planned homes across Pune and PCMC continues to grow. This evolution has also shaped the diverse portfolio of Pharande Spaces projects.
+</p>
 
-                <div class="project-info">
+</div>
 
-                    <span class="project-category">
-                        Premium Villa Living
-                    </span>
-
-                    <h3>Vaarivana – Urse</h3>
-
-                    <span class="gold-line"></span>
-
-                    <p>
-                        Vaarivana represents the company's vision for premium villa living. Located at Urse Central near the Mumbai–Pune Expressway, the project is spread across 247 acres and brings together private and twin golf villas, golf villa plots, natural landscapes and lifestyle infrastructure.
-                    </p>
-
-                    <p>
-                        The community includes a six-hole golf course, an 80,000 sq. ft. clubhouse, nature trails, sports facilities, play parks, natural water features and open garden cafés. Its location also provides connectivity towards Pune, Mumbai, Hinjawadi, Chakan and Lonavala.
-                    </p>
-
-                    <div class="project-features">
-
-                        <span>247 Acres</span>
-
-                        <span>Golf Villas</span>
-
-                        <span>Six-Hole Golf Course</span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-            <!-- PROJECT 02 : PUNEVILLE -->
-
-            <article class="project-card reveal" id="puneville">
-
-                <div class="project-media" data-label="Puneville">
-
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/puneville-gallery-02.jpg"
-                        alt="Puneville integrated township amenities in Punawale"
-                        loading="lazy"
-                        decoding="async">
-
-                    <span class="project-number">02</span>
-
-                    <div class="project-location">
-
-                        <svg class="pin" aria-hidden="true">
-                            <use href="#location-icon"></use>
-                        </svg>
-
-                        Punawale
-
-                    </div>
-
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
-
-                </div>
-
-                <div class="project-info">
-
-                    <span class="project-category">
-                        Integrated Township
-                    </span>
-
-                    <h3>Puneville – Punawale</h3>
-
-                    <span class="gold-line"></span>
-
-                    <p>
-                        Puneville represents an integrated township approach to residential development. Located in Punawale, the project spans 28 acres and offers 2, 2.5, 3 and 4 BHK homes.
-                    </p>
-
-                    <p>
-                        The development was conceived with Aedas and features multiple clubhouses, swimming pools, more than 40 lifestyle amenities and a skywalk connecting the towers to the central amenities. Its location provides access to Hinjawadi, Wakad, Baner, the Pimpri-Chinchwad industrial belt and other important destinations.
-                    </p>
-
-                    <div class="project-features">
-
-                        <span>28 Acres</span>
-
-                        <span>2, 2.5, 3 &amp; 4 BHK</span>
-
-                        <span>40+ Amenities</span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-            <!-- PROJECT 03 : L-AXIS -->
-
-            <article class="project-card reveal" id="l-axis">
-
-                <div class="project-media" data-label="L-Axis">
-
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/l-axis-gallery-01.jpg"
-                        alt="L-Axis residential apartments along Spine Road"
-                        loading="lazy"
-                        decoding="async">
-
-                    <span class="project-number">03</span>
-
-                    <div class="project-location">
-
-                        <svg class="pin" aria-hidden="true">
-                            <use href="#location-icon"></use>
-                        </svg>
-
-                        Spine Road
-
-                    </div>
-
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
-
-                </div>
-
-                <div class="project-info">
-
-                    <span class="project-category">
-                        Green Residential Living
-                    </span>
-
-                    <h3>L-Axis – Spine Road</h3>
-
-                    <span class="gold-line"></span>
-
-                    <p>
-                        L-Axis focuses on spacious residential living within a green environment. Spread across 11 acres along Spine Road, the project offers 2, 3 and 4 BHK residences.
-                    </p>
-
-                    <p>
-                        The development includes amenities such as a swimming pool, gymnasium, indoor games, basketball court, amphitheatre and children's play area. Its location also provides connectivity to Hinjawadi, Talawade IT Park, Chakan Industrial Estate and other important areas.
-                    </p>
-
-                    <div class="project-features">
-
-                        <span>11 Acres</span>
-
-                        <span>2, 3 &amp; 4 BHK</span>
-
-                        <span>Swimming Pool</span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-            <!-- PROJECT 04 : KAIROSA -->
-
-            <article class="project-card reveal" id="kairosa">
-
-                <div class="project-media" data-label="Kairosa">
-
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/kairosa-gallery-01.jpg"
-                        alt="Kairosa clubhouse and swimming pool in Punawale"
-                        loading="lazy"
-                        decoding="async">
-
-                    <span class="project-number">04</span>
-
-                    <div class="project-location">
-
-                        <svg class="pin" aria-hidden="true">
-                            <use href="#location-icon"></use>
-                        </svg>
-
-                        Punawale
-
-                    </div>
-
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
-
-                </div>
-
-                <div class="project-info">
-
-                    <span class="project-category">
-                        Gated Community
-                    </span>
-
-                    <h3>Kairosa – Punawale</h3>
-
-                    <span class="gold-line"></span>
-
-                    <p>
-                        Kairosa brings a gated community concept to Punawale. The project offers 1 and 2 BHK apartments with thoughtfully designed interiors and lifestyle amenities.
-                    </p>
-
-                    <p>
-                        Its location benefits from Punawale's expanding residential ecosystem and proximity to established communities and important employment corridors. The project is suited to buyers looking for well-planned apartment living in a growing part of West Pune.
-                    </p>
-
-                    <div class="project-features">
-
-                        <span>1 &amp; 2 BHK</span>
-
-                        <span>Gated Community</span>
-
-                        <span>West Pune</span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-            <!-- PROJECT 05 : VAANYA -->
-
-            <article class="project-card reveal" id="vaanya">
-
-                <div class="project-media" data-label="Vaanya">
-
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/woodsville-gallery-01.jpg"
-                        alt="Woodsville residential community in Moshi, associated with Vaanya"
-                        loading="lazy"
-                        decoding="async">
-
-                    <span class="project-number">05</span>
-
-                    <div class="project-location">
-
-                        <svg class="pin" aria-hidden="true">
-                            <use href="#location-icon"></use>
-                        </svg>
-
-                        Moshi
-
-                    </div>
-
-                    <span class="image-caption">
-                        Woodsville · Artistic Impression
-                    </span>
-
-                </div>
-
-                <div class="project-info">
-
-                    <span class="project-category">
-                        Planned Residential Community
-                    </span>
-
-                    <h3>Vaanya – Moshi</h3>
-
-                    <span class="gold-line"></span>
-
-                    <p>
-                        Vaanya is a planned residential community in Moshi, offering 2, 2.5 and 3 BHK apartments. The project adds to the company's presence in the northern PCMC growth corridor and reflects the increasing demand for organised residential communities in Moshi.
-                    </p>
-
-                    <div class="project-features">
-
-                        <span>2, 2.5 &amp; 3 BHK</span>
-
-                        <span>Moshi</span>
-
-                        <span>North PCMC</span>
-
-                    </div>
-
-                </div>
-
-            </article>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
-<!-- ============================================
-     LIFESTYLE SECTION
-============================================= -->
+<!-- COMMUNITY -->
+
+<section class="section" id="community">
+
+<div class="container split">
+
+<div>
+
+<div class="eyebrow">Community Living</div>
+
+<h2>
+Building Communities Alongside a Growing PCMC
+</h2>
+
+<div class="line"></div>
+
+<p>
+Urban development is not simply about constructing buildings. It involves understanding how people want to live and how neighbourhoods evolve over time.
+</p>
+
+<p>
+Pharande Spaces has followed a community-focused approach across its developments. The emphasis has been on combining homes with amenities, open spaces, recreation, connectivity and everyday conveniences.
+</p>
+
+<p>
+This philosophy can be seen across the company's residential portfolio, with each project designed around the characteristics and requirements of its location.
+</p>
+
+<a href="#projects" class="btn btn-green">
+Explore Communities <span>→</span>
+</a>
+
+</div>
+
+<figure class="photo">
+
+<img
+src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/puneville-gallery-02.jpg"
+alt="Pharande Spaces Puneville landscaped township amenities"
+loading="lazy">
+
+<figcaption>Artistic Impression</figcaption>
+
+</figure>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="section cream" id="projects">
+
+<div class="container">
+
+<div class="center">
+
+<div class="eyebrow">Residential Portfolio</div>
+
+<h2>
+Exploring Pharande Spaces Projects Across Pune and PCMC
+</h2>
+
+<div class="line"></div>
+
+</div>
+
+<div class="project-links">
+
+<a href="project/vaarivana/">Vaarivana</a>
+
+<a href="#puneville">Puneville</a>
+
+<a href="#l-axis">L-Axis</a>
+
+<a href="#kairosa">Kairosa</a>
+
+<a href="#vaanya">Vaanya</a>
+
+</div>
+
+<div class="project-list">
+
+<!-- VAARIVANA -->
+
+<article class="project-card" id="vaarivana">
+
+<figure class="project-image">
+
+<img
+src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/vaarivana-gallery-01.jpg"
+alt="Vaarivana by Pharande Spaces golf villa community in Urse"
+loading="lazy">
+
+<span class="project-number">01</span>
+
+<figcaption>Artistic Impression</figcaption>
+
+</figure>
+
+<div class="project-content">
+
+<span class="tag">Premium Villa Living</span>
+
+<h3>
+<a href="project/vaarivana/">
+Vaarivana – Urse
+</a>
+</h3>
+
+<div class="line"></div>
+
+<p>
+Vaarivana represents the company's vision for premium villa living. Located at Urse Central near the Mumbai–Pune Expressway, the project is spread across 247 acres and brings together private and twin golf villas, golf villa plots, natural landscapes and lifestyle infrastructure.
+</p>
+
+<p>
+The community includes a six-hole golf course, an 80,000 sq. ft. clubhouse, nature trails, sports facilities, play parks, natural water features and open garden cafés. Its location also provides connectivity towards Pune, Mumbai, Hinjawadi, Chakan and Lonavala.
+</p>
+
+<p class="note">
+The clubhouse area above follows the brochure. The project website lists a different figure; confirm the applicable specifications with the developer.
+</p>
+
+<div class="features">
+
+<span>247 Acres</span>
+
+<span>Golf Villas</span>
+
+<span>Urse Central</span>
+
+</div>
+
+<a href="project/vaarivana/" class="btn btn-green">
+Explore Vaarivana <span>→</span>
+</a>
+
+</div>
+
+</article>
+
+<!-- PUNEVILLE -->
+
+<article class="project-card" id="puneville">
+
+<figure class="project-image">
+
+<img
+src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/puneville-gallery-02.jpg"
+alt="Pharande Spaces Puneville township in Punawale"
+loading="lazy">
+
+<span class="project-number">02</span>
+
+<figcaption>Artistic Impression</figcaption>
+
+</figure>
+
+<div class="project-content">
+
+<span class="tag">Integrated Township</span>
+
+<h3>Puneville – Punawale</h3>
+
+<div class="line"></div>
+
+<p>
+Puneville represents an integrated township approach to residential development. Located in Punawale, the project spans 28 acres and offers 2, 2.5, 3 and 4 BHK homes.
+</p>
+
+<p>
+The development was conceived with Aedas and features multiple clubhouses, swimming pools, more than 40 lifestyle amenities and a skywalk connecting the towers to the central amenities. Its location provides access to Hinjawadi, Wakad, Baner, the Pimpri-Chinchwad industrial belt and other important destinations.
+</p>
+
+<div class="features">
+
+<span>28 Acres</span>
+
+<span>2, 2.5, 3 &amp; 4 BHK</span>
+
+<span>40+ Amenities</span>
+
+</div>
+
+</div>
+
+</article>
+
+<!-- L AXIS -->
+
+<article class="project-card" id="l-axis">
+
+<figure class="project-image">
+
+<img
+src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/l-axis-gallery-01.jpg"
+alt="Pharande Spaces L-Axis apartments on Spine Road"
+loading="lazy">
+
+<span class="project-number">03</span>
+
+<figcaption>Artistic Impression</figcaption>
+
+</figure>
+
+<div class="project-content">
+
+<span class="tag">Green Residential Living</span>
+
+<h3>L-Axis – Spine Road</h3>
+
+<div class="line"></div>
+
+<p>
+L-Axis focuses on spacious residential living within a green environment. Spread across 11 acres along Spine Road, the project offers 2, 3 and 4 BHK residences.
+</p>
+
+<p>
+The development includes amenities such as a swimming pool, gymnasium, indoor games, basketball court, amphitheatre and children's play area. Its location also provides connectivity to Hinjawadi, Talawade IT Park, Chakan Industrial Estate and other important areas.
+</p>
+
+<div class="features">
+
+<span>11 Acres</span>
+
+<span>Spine Road</span>
+
+<span>Swimming Pool</span>
+
+</div>
+
+</div>
+
+</article>
+
+<!-- KAIROSA -->
+
+<article class="project-card" id="kairosa">
+
+<figure class="project-image">
+
+<img
+src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/kairosa-gallery-01.jpg"
+alt="Kairosa by Pharande Spaces swimming pool and clubhouse"
+loading="lazy">
+
+<span class="project-number">04</span>
+
+<figcaption>Artistic Impression</figcaption>
+
+</figure>
+
+<div class="project-content">
+
+<span class="tag">Gated Community</span>
+
+<h3>Kairosa – Punawale</h3>
+
+<div class="line"></div>
+
+<p>
+Kairosa brings a gated community concept to Punawale. The project offers 1 and 2 BHK apartments with thoughtfully designed interiors and lifestyle amenities.
+</p>
+
+<p>
+Its location benefits from Punawale's expanding residential ecosystem and proximity to established communities and important employment corridors. The project is suited to buyers looking for well-planned apartment living in a growing part of West Pune.
+</p>
+
+<div class="features">
+
+<span>1 &amp; 2 BHK</span>
+
+<span>Gated Community</span>
+
+<span>West Pune</span>
+
+</div>
+
+</div>
+
+</article>
+
+<!-- VAANYA -->
+
+<article class="project-card" id="vaanya">
+
+<div class="project-image">
+
+<div class="location-art">
+
+<strong>Vaanya</strong>
+
+<small>Moshi · Pune</small>
+
+</div>
+
+<span class="project-number">05</span>
+
+</div>
+
+<div class="project-content">
+
+<span class="tag">Planned Community</span>
+
+<h3>Vaanya – Moshi</h3>
+
+<div class="line"></div>
+
+<p>
+Vaanya is a planned residential community in Moshi, offering 2, 2.5 and 3 BHK apartments. The project adds to the company's presence in the northern PCMC growth corridor and reflects the increasing demand for organised residential communities in Moshi.
+</p>
+
+<div class="features">
+
+<span>2, 2.5 &amp; 3 BHK</span>
+
+<span>Moshi</span>
+
+<span>North PCMC</span>
+
+</div>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LIFESTYLE -->
 
 <section class="lifestyle" id="lifestyle">
 
-    <div class="lifestyle-bg" aria-hidden="true"></div>
+<div class="container">
 
-    <div class="container">
+<div class="lifestyle-content">
 
-        <div class="lifestyle-content reveal-left">
+<div class="eyebrow">Evolving Lifestyles</div>
 
-            <div class="eyebrow">
-                Evolving Lifestyles
-            </div>
+<h2>
+Growing With Changing Homebuyer Expectations
+</h2>
 
-            <h2 class="section-heading">
-                Growing With Changing Homebuyer Expectations
-            </h2>
+<div class="line"></div>
 
-            <span class="gold-line"></span>
+<p>
+The expectations of homebuyers have changed significantly over the years.
+</p>
 
-            <p>
-                The expectations of homebuyers have changed significantly over the years.
-            </p>
+<p>
+Earlier, conversations often centred around price, location and carpet area. Today, buyers increasingly consider connectivity, lifestyle amenities, open spaces, wellness, community planning and long-term liveability.
+</p>
 
-            <p>
-                Earlier, conversations often centred around price, location and carpet area. Today, buyers increasingly consider connectivity, lifestyle amenities, open spaces, wellness, community planning and long-term liveability.
-            </p>
+<p>
+The evolution of these preferences is reflected across the Pharande Spaces projects portfolio. From integrated township living at Puneville to premium villa living at Vaarivana, the developments address different lifestyle requirements across Pune and PCMC.
+</p>
 
-            <p>
-                The evolution of these preferences is reflected across the Pharande Spaces projects portfolio. From integrated township living at Puneville to premium villa living at Vaarivana, the developments address different lifestyle requirements across Pune and PCMC.
-            </p>
+<a href="project/vaarivana/" class="btn btn-primary">
+Discover Vaarivana <span>→</span>
+</a>
 
-            <div class="hero-actions">
+</div>
 
-                <a href="#projects" class="btn btn-primary">
+</div>
 
-                    Explore Our Projects
-
-                    <span class="arrow" aria-hidden="true">→</span>
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <span class="image-caption">
-        Artistic Impression
-    </span>
+<div class="hero-caption">
+Vaarivana · Artistic Impression
+</div>
 
 </section>
 
-<!-- ============================================
-     SUSTAINABILITY SECTION
-============================================= -->
+<!-- SUSTAINABILITY -->
 
-<section class="sustainability section-padding"
-         id="sustainability">
+<section class="section soft-green" id="sustainability">
 
-    <div class="container">
+<div class="container split">
 
-        <div class="sustainability-grid">
+<figure class="photo round">
 
-            <div class="sustainability-visual reveal-left">
+<img
+src="https://vaarivana.com/wp-content/themes/vaarivana/images/golf-villa/life3-mob.webp"
+alt="Landscaped gardens at Vaarivana"
+loading="lazy">
 
-                <div class="image-frame sustainability-image"
-                     data-label="Greenovation">
+<figcaption>Artistic Impression</figcaption>
 
-                    <img
-                        src="https://pharandespaces.com/wp-content/themes/pharandespaces-new/images/vaarivana-gallery-01.jpg"
-                        alt="Green landscapes and open spaces at Pharande Vaarivana"
-                        loading="lazy"
-                        decoding="async">
+</figure>
 
-                    <span class="image-caption">
-                        Artistic Impression
-                    </span>
+<div>
 
-                </div>
+<div class="eyebrow">Greenovation</div>
 
-            </div>
+<h2>
+A Focus on Planned and Sustainable Development
+</h2>
 
-            <div class="sustainability-content reveal-right">
+<div class="line"></div>
 
-                <div class="leaf-icon" aria-hidden="true">
+<p>
+As cities expand, responsible planning becomes increasingly important. Residential communities need to consider not only the homes themselves but also green spaces, recreational areas, infrastructure, and the overall living environment. Pharande Spaces Pune reflects this approach by focusing on thoughtfully planned communities that respond to the evolving needs of modern homebuyers.
+</p>
 
-                    <svg viewBox="0 0 24 24"
-                         fill="none"
-                         stroke="currentColor"
-                         stroke-width="1.5"
-                         stroke-linecap="round"
-                         stroke-linejoin="round">
+<p>
+Pharande Spaces follows its Greenovation philosophy, which focuses on greener environments, thoughtful planning, and environmentally conscious development. This approach supports the broader objective of creating communities that remain relevant as cities and lifestyles evolve.
+</p>
 
-                        <path d="M11 20A7 7 0 0 1 9.8 6.1C13.2 5.5 17 5 20 2c1 5 1 10-1 14a7 7 0 0 1-8 4Z"/>
+</div>
 
-                        <path d="M2 22c2-6 7-10 13-13"/>
-
-                    </svg>
-
-                </div>
-
-                <div class="eyebrow">
-                    Greenovation
-                </div>
-
-                <h2 class="section-heading">
-                    A Focus on Planned and Sustainable Development
-                </h2>
-
-                <span class="gold-line"></span>
-
-                <p>
-                    As cities expand, responsible planning becomes increasingly important. Residential communities need to consider not only the homes themselves but also green spaces, recreational areas, infrastructure, and the overall living environment. Pharande Spaces Pune reflects this approach by focusing on thoughtfully planned communities that respond to the evolving needs of modern homebuyers.
-                </p>
-
-                <p>
-                    Pharande Spaces follows its Greenovation philosophy, which focuses on greener environments, thoughtful planning, and environmentally conscious development. This approach supports the broader objective of creating communities that remain relevant as cities and lifestyles evolve.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
-<!-- ============================================
-     LOOKING AHEAD
-============================================= -->
+<!-- LOOKING AHEAD -->
 
-<section class="future section-padding" id="future">
+<section class="section" id="future">
 
-    <div class="container">
+<div class="container split">
 
-        <div class="future-grid">
+<div>
 
-            <div class="future-heading reveal-left">
+<div class="eyebrow">The Journey Continues</div>
 
-                <div class="eyebrow">
-                    The Journey Continues
-                </div>
+<h2>Looking Ahead</h2>
 
-                <h2 class="section-heading">
-                    Looking Ahead
-                </h2>
+<div class="line"></div>
 
-                <span class="gold-line"></span>
+<p class="lead">
 
-                <a href="#projects"
-                   class="future-decoration"
-                   aria-label="Explore featured projects">
+PCMC's growth story continues to develop with improving connectivity, expanding infrastructure, employment opportunities and increasing residential demand.
 
-                    <span aria-hidden="true">↗</span>
+</p>
 
-                </a>
+</div>
 
-            </div>
+<div>
 
-            <div class="future-text reveal-right">
+<p>
+For a developer that has been active in the region since 1994, this transformation represents a journey of continuous evolution. From emerging residential corridors to established communities, Pharande Spaces has continued to develop projects based on changing homebuyer expectations and the long-term potential of their locations.
+</p>
 
-                <p>
-                    PCMC's growth story continues to develop with improving connectivity, expanding infrastructure, employment opportunities and increasing residential demand.
-                </p>
+<p>
+Today, the company's portfolio spans different formats and locations from apartments and integrated townships to premium villa communities. This allows homebuyers to explore different living options while remaining connected to the wider growth story of Pune and PCMC.
+</p>
 
-                <p>
-                    For a developer that has been active in the region since 1994, this transformation represents a journey of continuous evolution. From emerging residential corridors to established communities, Pharande Spaces has continued to develop projects based on changing homebuyer expectations and the long-term potential of their locations.
-                </p>
+<div class="quote">
 
-                <p>
-                    Today, the company's portfolio spans different formats and locations from apartments and integrated townships to premium villa communities. This allows homebuyers to explore different living options while remaining connected to the wider growth story of Pune and PCMC.
-                </p>
+The journey that began more than three decades ago continues with a simple objective: to create thoughtfully planned communities that combine quality, connectivity, lifestyle and long-term value.
 
-                <div class="future-quote">
+</div>
 
-                    <p>
-                        The journey that began more than three decades ago continues with a simple objective: to create thoughtfully planned communities that combine quality, connectivity, lifestyle and long-term value.
-                    </p>
+</div>
 
-                </div>
+</div>
 
-            </div>
+</section>
 
-        </div>
+<!-- INTERNAL LINKS -->
 
-    </div>
+<section class="section dark">
+
+<div class="container cta">
+
+<div class="eyebrow">Explore More</div>
+
+<h2>Discover Pharande Spaces</h2>
+
+<p>
+Explore Vaarivana in Urse and visit the Pharande Spaces reviews section.
+</p>
+
+<div class="hero-actions">
+
+<a href="project/vaarivana/" class="btn btn-primary">
+Vaarivana by Pharande Spaces <span>→</span>
+</a>
+
+<a href="pharande-spaces-reviews/" class="btn btn-outline">
+Pharande Spaces Reviews <span>→</span>
+</a>
+
+</div>
+
+</div>
 
 </section>
 
 </main>
 
-<!-- ============================================
-     FOOTER
-============================================= -->
+<!-- FOOTER -->
 
 <footer>
 
-    <div class="container">
+<div class="container">
 
-        <div class="footer-main">
+<div class="footer-top">
 
-            <a href="#top"
-               class="logo footer-logo"
-               aria-label="Pharande Spaces home">
+<a href="./" class="logo">
 
-                <svg class="logo-icon" aria-hidden="true">
-                    <use href="#brand-icon"></use>
-                </svg>
+<span class="logo-icon" aria-hidden="true">
+<i></i><i></i><i></i>
+</span>
 
-                <span class="logo-text">
+<span class="logo-name">
+Pharande
+<small>Spaces</small>
+</span>
 
-                    <span class="logo-name">Pharande</span>
+</a>
 
-                    <span class="logo-sub">Spaces</span>
+<div class="footer-links">
 
-                </span>
+<a href="./">Home</a>
 
-            </a>
+<a href="#about">Our Legacy</a>
 
-            <div class="footer-links">
+<a href="#projects">Projects</a>
 
-                <a href="#about">Our Legacy</a>
+<a href="project/vaarivana/">Vaarivana</a>
 
-                <a href="#community">Communities</a>
+<a href="pharande-spaces-reviews/">
+Pharande Spaces Reviews
+</a>
 
-                <a href="#projects">Projects</a>
+<a href="#sustainability">Sustainability</a>
 
-                <a href="#lifestyle">Lifestyle</a>
+</div>
 
-                <a href="#sustainability">Sustainability</a>
+</div>
 
-                <a href="#future">Looking Ahead</a>
+<div class="footer-bottom">
 
-            </div>
+<p>© 2026 Pharande Spaces</p>
 
-        </div>
+<a href="#top">Back to Top ↑</a>
 
-        <div class="footer-bottom">
+</div>
 
-            <p>© 2026 Pharande Spaces </p>
-
-            <a href="#top">
-                Back to Top ↑
-            </a>
-
-        </div>
-
-    </div>
+</div>
 
 </footer>
 
-<!-- BACK TO TOP BUTTON -->
-
-<button class="back-top"
-        id="backTop"
-        aria-label="Back to top">
-
-    ↑
-
-</button>
-
-<!-- ============================================
-     JAVASCRIPT
-============================================= -->
-
-<script>
-
-"use strict";
-
-/* ============================================
-   ELEMENT SELECTORS
-============================================ */
-
-const navbar = document.getElementById("navbar");
-
-const progressBar = document.getElementById("progressBar");
-
-const backTop = document.getElementById("backTop");
-
-const menuToggle = document.getElementById("menuToggle");
-
-const navLinks = document.getElementById("navLinks");
-
-const navigationItems = document.querySelectorAll(".nav-links a");
-
-const reducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-);
-
-/* ============================================
-   MOBILE NAVIGATION
-============================================ */
-
-function closeMenu(){
-
-    menuToggle.classList.remove("open");
-
-    navLinks.classList.remove("open");
-
-    menuToggle.setAttribute("aria-expanded","false");
-
-    menuToggle.setAttribute("aria-label","Open navigation");
-
-}
-
-menuToggle.addEventListener("click",()=>{
-
-    const isOpen = navLinks.classList.toggle("open");
-
-    menuToggle.classList.toggle("open",isOpen);
-
-    menuToggle.setAttribute("aria-expanded",String(isOpen));
-
-    menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation" : "Open navigation"
-    );
-
-});
-
-navigationItems.forEach(link=>{
-
-    link.addEventListener("click",closeMenu);
-
-});
-
-document.addEventListener("click",event=>{
-
-    if(!navbar.contains(event.target)){
-
-        closeMenu();
-
-    }
-
-});
-
-document.addEventListener("keydown",event=>{
-
-    if(event.key === "Escape" &&
-       navLinks.classList.contains("open")){
-
-        closeMenu();
-
-        menuToggle.focus();
-
-    }
-
-});
-
-window.addEventListener("resize",()=>{
-
-    if(window.innerWidth > 950){
-
-        closeMenu();
-
-    }
-
-});
-
-/* ============================================
-   SCROLL REVEAL ANIMATIONS
-============================================ */
-
-const animatedElements = document.querySelectorAll(
-    ".reveal, .reveal-left, .reveal-right"
-);
-
-if("IntersectionObserver" in window &&
-   !reducedMotion.matches){
-
-    const revealObserver = new IntersectionObserver(
-        entries=>{
-
-            entries.forEach(entry=>{
-
-                if(entry.isIntersecting){
-
-                    entry.target.classList.add("visible");
-
-                    revealObserver.unobserve(entry.target);
-
-                }
-
-            });
-
-        },
-        {
-            threshold:0.08,
-            rootMargin:"0px 0px -35px 0px"
-        }
-    );
-
-    document.documentElement.classList.add("motion-ready");
-
-    animatedElements.forEach(element=>{
-
-        revealObserver.observe(element);
-
-    });
-
-}else{
-
-    animatedElements.forEach(element=>{
-
-        element.classList.add("visible");
-
-    });
-
-}
-
-/* ============================================
-   NAVIGATION ACTIVE STATE
-============================================ */
-
-const navigationSections = Array.from(
-    navigationItems
-).map(link=>{
-
-    return {
-
-        link:link,
-
-        section:document.querySelector(
-            link.getAttribute("href")
-        )
-
-    };
-
-}).filter(item=>item.section);
-
-function updateActiveNavigation(){
-
-    let activeLink = null;
-
-    navigationSections.forEach(item=>{
-
-        const rect = item.section.getBoundingClientRect();
-
-        if(rect.top <= 160 && rect.bottom > 160){
-
-            activeLink = item.link;
-
-        }
-
-    });
-
-    navigationItems.forEach(link=>{
-
-        const isActive = link === activeLink;
-
-        link.classList.toggle("active",isActive);
-
-        if(isActive){
-
-            link.setAttribute("aria-current","location");
-
-        }else{
-
-            link.removeAttribute("aria-current");
-
-        }
-
-    });
-
-}
-
-/* ============================================
-   SCROLL PROGRESS AND HEADER
-============================================ */
-
-let ticking = false;
-
-function updateScrollEffects(){
-
-    const scrollPosition = window.scrollY;
-
-    const documentHeight =
-        document.documentElement.scrollHeight -
-        window.innerHeight;
-
-    const scrollProgress = documentHeight > 0
-        ? Math.min(1,Math.max(0,scrollPosition/documentHeight))
-        : 0;
-
-    progressBar.style.transform =
-        `scaleX(${scrollProgress})`;
-
-    navbar.classList.toggle(
-        "scrolled",
-        scrollPosition > 40
-    );
-
-    backTop.classList.toggle(
-        "show",
-        scrollPosition > 550
-    );
-
-    updateActiveNavigation();
-
-    ticking = false;
-
-}
-
-function requestScrollUpdate(){
-
-    if(!ticking){
-
-        window.requestAnimationFrame(updateScrollEffects);
-
-        ticking = true;
-
-    }
-
-}
-
-window.addEventListener(
-    "scroll",
-    requestScrollUpdate,
-    {passive:true}
-);
-
-window.addEventListener(
-    "resize",
-    requestScrollUpdate
-);
-
-window.addEventListener(
-    "load",
-    requestScrollUpdate
-);
-
-updateScrollEffects();
-
-/* ============================================
-   BACK TO TOP
-============================================ */
-
-backTop.addEventListener("click",()=>{
-
-    window.scrollTo({
-
-        top:0,
-
-        behavior:reducedMotion.matches
-            ? "auto"
-            : "smooth"
-
-    });
-
-});
-
-/* ============================================
-   IMAGE ERROR HANDLING
-============================================ */
-
-document.querySelectorAll(
-    ".image-frame img, .project-media img"
-).forEach(image=>{
-
-    function handleImageError(){
-
-        const parent = image.parentElement;
-
-        image.hidden = true;
-
-        image.style.display = "none";
-
-        parent.classList.add("image-unavailable");
-
-    }
-
-    image.addEventListener("error",handleImageError);
-
-    if(image.complete && image.naturalWidth === 0){
-
-        handleImageError();
-
-    }
-
-});
-
-</script>
+<a class="back-top" href="#top" aria-label="Back to top">↑</a>
 
 </body>
+
 </html>
